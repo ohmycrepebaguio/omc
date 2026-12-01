@@ -1,6 +1,6 @@
 // ===== SETTINGS =====
-const ORDERS_OPEN = true;            // set false to show the "taking a break" popup
-const REOPEN_DATE = "Monday";
+const ORDERS_OPEN = false;            // set false to show the "taking a break" popup
+const REOPEN_DATE = "Monday, Dec 7";
 // ====================
 const $ = s => document.querySelector(s);
 $("#menuBtn").onclick = () => $("#nav").classList.toggle("open");

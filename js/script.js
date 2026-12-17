@@ -1,5 +1,5 @@
 // ===== SETTINGS =====
-const ORDERS_OPEN = true;            // set false to show the "taking a break" popup
+const ORDERS_OPEN = false;            // set false to show the "taking a break" popup
 const REOPEN_DATE = "Monday, Dec 7. We are currently sold out!";
 // ====================
 const $ = s => document.querySelector(s);
